@@ -4,7 +4,7 @@ We build and maintain the Score open format — a portable, human-readable speci
 
 Repositories
 
-score — Score format specification (MIT)
+[Score](https://github.com/MultipleWorks/score) — Score format specification (MIT)
 
 More
 multipleworks.com.hk
